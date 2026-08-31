@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fff7ed;
+  --foreground: #1c1917;
+}
